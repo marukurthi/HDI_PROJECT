@@ -1,0 +1,7 @@
+Model Comparison (Regression, target = hdi_score)
+==================================================
+Linear Regression     R2=0.8223  MAE=0.0341  RMSE=0.0449
+Random Forest         R2=0.9376  MAE=0.0213  RMSE=0.0266
+Gradient Boosting     R2=0.9741  MAE=0.0133  RMSE=0.0172
+
+Selected model: Gradient Boosting (R2=0.9741)
